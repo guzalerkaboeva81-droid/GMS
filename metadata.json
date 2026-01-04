@@ -1,0 +1,5 @@
+{
+  "name": "GMS",
+  "description": "An application for administrators to create tests and for employees to solve them. Features role-based access for admins and employees, test creation, employee management, and results tracking.",
+  "requestFramePermissions": []
+}
